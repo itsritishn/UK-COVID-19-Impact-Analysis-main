@@ -1,0 +1,6 @@
+pyproject.toml
+uk_covid_impact_analysis.egg-info/PKG-INFO
+uk_covid_impact_analysis.egg-info/SOURCES.txt
+uk_covid_impact_analysis.egg-info/dependency_links.txt
+uk_covid_impact_analysis.egg-info/requires.txt
+uk_covid_impact_analysis.egg-info/top_level.txt

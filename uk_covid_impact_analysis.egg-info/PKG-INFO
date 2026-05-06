@@ -1,0 +1,35 @@
+Metadata-Version: 2.4
+Name: uk-covid-impact-analysis
+Version: 0.1.0
+Summary: Analysis of COVID-19 impact on the UK using historical data.
+Author-email: Ritish N <your.email@example.com>
+Keywords: covid,uk,data-analysis,impact-analysis
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Information Analysis
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: scipy
+Requires-Dist: jupyter
+Requires-Dist: ipykernel
+Requires-Dist: scikit-learn
+Requires-Dist: openpyxl
+Requires-Dist: lxml
+Requires-Dist: plotly>=6.2.0
+Requires-Dist: requests>=2.32.4
+Requires-Dist: beautifulsoup4>=4.13.4
+Requires-Dist: folium>=0.20.0
+Requires-Dist: geopandas>=1.1.1
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: flake8; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: pre-commit; extra == "dev"
